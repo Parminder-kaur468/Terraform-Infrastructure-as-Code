@@ -1,0 +1,10 @@
+flowchart TB
+  CODE["Terraform configuration"] --> FMT["Format and validate"]
+  FMT --> INIT["terraform init"]
+  INIT --> PLAN["terraform plan"]
+  PLAN --> REVIEW["Human review / approval"]
+  REVIEW --> APPLY["terraform apply"]
+  APPLY --> CLOUD["Cloud resources"]
+  CLOUD --> STATE["Remote state and locking"]
+  STATE --> PLAN
+  PLAN --> DESTROY["Controlled teardown · lab only"]
