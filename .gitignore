@@ -1,0 +1,15 @@
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfplan
+*.tfvars
+*.tfvars.json
+.env
+.env.*
+!.env.example
+kubeconfig
+*.kubeconfig
+credentials
+*.pem
+*.key
+.DS_Store
